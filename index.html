@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+    <p id="login-error"></p>
+  </div>
+
+  <div id="user-dashboard" class="hidden">
+    <h2>Welcome, <span id="user-name"></span></h2>
+    <p id="flag-warning"></p>
+    <button onclick="markLogin()">Mark Login</button>
+    <button onclick="markLunchOut()">Lunch Out</button>
+    <button onclick="markLunchIn()">Lunch In</button>
+    <button onclick="markLogout()">Mark Logout</button>
+    <div id="user-stats"></div>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div id="admin-dashboard" class="hidden">
+    <h2>Admin Panel</h2>
+    <button onclick="showAddUserForm()">Add New User</button>
+    <div id="add-user-form" class="hidden">
+      <input type="text" id="new-username" placeholder="Username">
+      <input type="password" id="new-password" placeholder="Password">
+      <button onclick="addUser()">Add</button>
+    </div>
+    <h3>Attendance Reports</h3>
+    <div id="leaderboard"></div>
+    <div id="all-user-stats"></div>
+    <button onclick="exportData()">Export to CSV</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
